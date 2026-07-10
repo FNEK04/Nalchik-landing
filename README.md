@@ -1,5 +1,5 @@
 # Nalchik Travel Club
 
-![Screenshot](screen.png)
+![Screenshot](screen.jpg)
 
 🔗 [Deployed site](https://nalchik-landing.vercel.app/)
